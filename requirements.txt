@@ -1,0 +1,9 @@
+# TranscriberAgent (speech → text)
+
+# IntentAgent (decide if it’s a question or note)
+
+# AnswerAgent (for factual Q&A)
+
+# SummarizerAgent (for summarizing notes)
+
+# AgentEngine (coordinates the flow)
